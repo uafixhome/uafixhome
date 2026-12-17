@@ -985,7 +985,7 @@
              type/size limits) is a UX convenience, not a security boundary — Formspree
              performs its own server-side handling of whatever is submitted.
       -->
-      <form id="estimate-form" enctype="multipart/form-data" novalidate>
+      <form id="estimate-form" method="POST" action="https://formspree.io/f/meajwrqq" enctype="multipart/form-data" novalidate>
         <div class="form-row"><label for="f-name">Full Name</label><input id="f-name" name="name" type="text" placeholder="Jane Smith" autocomplete="name" required></div>
         <div class="form-two">
           <div class="form-row"><label for="f-phone">Phone Number</label><input id="f-phone" name="phone" type="tel" placeholder="(555) 555-5555" autocomplete="tel" required></div>
